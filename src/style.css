@@ -53,8 +53,35 @@ body {
   z-index: 2;
 }
 
+/* Header y navegación */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
 /* Opcional: Un pequeño overlay oscuro para pantallas muy chicas si el texto se solapa con la luz */
 @media (max-width: 768px) {
+  header {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .nav {
+    gap: 1rem;
+  }
+
   .hero-bg::after {
     content: "";
     position: absolute;
