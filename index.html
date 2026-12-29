@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8" />
@@ -10,23 +10,52 @@
 </head>
 
 <body>
-  <section class="hero-bg">
-    <header>
-      <span>&lt;/&gt; yasmin.dev</span>
-      <nav class="nav">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
-    </header>
+  <header class="topbar">
+    <a class="brand" href="#inicio">
+      <span class="brand-code">&lt;/&gt;</span>
+      <span class="brand-name">yasmin</span><span class="brand-ext">.dev</span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
 
-    <main>
-      <h1>Hola, soy Yasmin Ortega</h1>
-      <p>Estudiante de Informática | Desarrolladora Full Stack en formación</p>
+  <main>
+    <section id="inicio" class="hero-bg">
 
-    </main>
-  </section>
+      <main class="hero-main">
+        <div class="hero-content">
+          <p class="eyebrow">Estudiante de Informática · UNO</p>
+          <h1>Hola, soy Yasmin Ortega</h1>
+          <p class="subtitle">
+            Desarrolladora Full Stack en formación. Me interesa la tecnología, resolver problemas
+            y crear soluciones que faciliten el día a día de las personas.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn-secondary" href="#contacto">Contacto</a>
+          </div>
+        </div>
+      </main>
+    </section>
 
+    <section id="sobre-mi" class="section">
+      <!-- Foto, formación (UNO, Fundación Pescar, Instituto Windsor) y stack -->
+    </section>
+
+    <section id="proyectos" class="section">
+      <!-- Tarjetas de EnsamblaPC, AVIVATEAPP y Cibercafé (Grupo 4) -->
+    </section>
+
+    <section id="contacto" class="section">
+      <!-- Correo, LinkedIn y GitHub -->
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
 </body>
+
 
 </html>
