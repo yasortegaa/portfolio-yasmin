@@ -245,11 +245,101 @@ body {
   }
 }
 
+/* Sección Sobre mí */
+#sobre-mi {
+  width: 100%;
+  padding: 6rem 0;
+  background: radial-gradient(circle at 80% 30%, rgba(76, 38, 115, 0.28) 0%, transparent 55%),
+    linear-gradient(180deg, var(--bg-dark) 0%, #0D0918 50%, var(--bg-dark) 100%);
+}
+
+#sobre-mi h4 {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 2rem;
+  padding: 0 3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-lilac);
+}
+
 .div-grid-sobremi {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3.5rem;
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
-  padding: 3rem;
+  padding: 0 3rem;
+}
+
+.div-texto-sobremi h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.div-texto-sobremi p {
+  margin: 0;
+  max-width: 56ch;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.div-grid-sobremi > div:last-child {
+  background: rgba(25, 19, 40, 0.65);
+  border: 1px solid rgba(228, 160, 245, 0.18);
+  border-radius: 1.25rem;
+  padding: 2rem;
+}
+
+.div-grid-sobremi > div:last-child p {
+  margin: 0;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(245, 243, 250, 0.08);
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.div-grid-sobremi > div:last-child p:first-child {
+  padding-top: 0;
+}
+
+.div-grid-sobremi > div:last-child p:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  #sobre-mi {
+    padding: 4rem 0;
+  }
+
+  #sobre-mi h4 {
+    padding: 0 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .div-grid-sobremi {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 0 1.5rem;
+  }
+
+  .div-grid-sobremi > div:last-child {
+    padding: 1.5rem;
+  }
 }
