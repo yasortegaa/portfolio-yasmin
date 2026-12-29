@@ -294,18 +294,18 @@ body {
   color: var(--text-secondary);
 }
 
-.div-texto-sobremi p + p {
+.div-texto-sobremi p+p {
   margin-top: 1.25rem;
 }
 
-.div-grid-sobremi > div:last-child {
+.div-grid-sobremi>div:last-child {
   background: rgba(25, 19, 40, 0.65);
   border: 1px solid rgba(228, 160, 245, 0.18);
   border-radius: 1.25rem;
   padding: 2rem;
 }
 
-.div-grid-sobremi > div:last-child p {
+.div-grid-sobremi>div:last-child p {
   margin: 0;
   padding: 1.25rem 0;
   border-bottom: 1px solid rgba(245, 243, 250, 0.08);
@@ -315,11 +315,11 @@ body {
   line-height: 1.6;
 }
 
-.div-grid-sobremi > div:last-child p:first-child {
+.div-grid-sobremi>div:last-child p:first-child {
   padding-top: 0;
 }
 
-.div-grid-sobremi > div:last-child p:last-child {
+.div-grid-sobremi>div:last-child p:last-child {
   padding-bottom: 0;
   border-bottom: none;
   color: var(--text-secondary);
@@ -343,7 +343,7 @@ body {
     padding: 0 1.5rem;
   }
 
-  .div-grid-sobremi > div:last-child {
+  .div-grid-sobremi>div:last-child {
     padding: 1.5rem;
   }
 }
@@ -472,4 +472,29 @@ body {
   .proyectos-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Footer */
+.footer {
+  width: 100%;
+  background: var(--bg-dark);
+  border-top: 1px solid rgba(228, 160, 245, 0.14);
+}
+
+.footer-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
 }
