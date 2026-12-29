@@ -488,7 +488,7 @@ body {
   align-items: center;
 }
 
-.contacto-info h2 span {
+.contacto-info h1 span {
   display: block;
   color: var(--accent-lilac);
 }
