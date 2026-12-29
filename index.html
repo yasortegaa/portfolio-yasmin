@@ -123,7 +123,38 @@
     </section>
 
     <section id="contacto" class="section">
-      <!-- Correo, LinkedIn y GitHub -->
+      <div class="contacto-grid">
+        <!-- Columna izquierda: texto -->
+        <div class="contacto-info">
+          <p>03 — Contacto</p>
+          <h1>Hablemos de <span>tu próximo proyecto.</span></h1>
+          <p>¿Tenés una idea, una consulta o una oportunidad para colaborar? Contame qué tenés en mente.</p>
+          <p>Buenos Aires, Argentina</p>
+        </div>
+
+        <!-- Columna derecha: formulario -->
+        <form class="contacto-form">
+          <h3>Enviame un mensaje</h3>
+
+          <div class="contacto-row">
+            <div>
+              <label for="nombre">Nombre</label>
+              <input id="nombre" type="text" placeholder="Tu nombre" />
+            </div>
+            <div>
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" type="email" placeholder="tu@correo.com" />
+            </div>
+          </div>
+
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="4" placeholder="Contame sobre tu idea o consulta..."></textarea>
+          </div>
+
+          <button type="submit">Enviar mensaje</button>
+        </form>
+      </div>
     </section>
   </main>
 
