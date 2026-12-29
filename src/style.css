@@ -244,3 +244,12 @@ body {
     height: 220px;
   }
 }
+
+.div-grid-sobremi {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem;
+}
